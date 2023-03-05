@@ -1,5 +1,3 @@
-# Starting a Project
-
 To automate a process, you have to create a new project by clicking on the "new project" icon, select a folder where you want your project to run and click 'Open.'
 
 ## Adding a Code Block
