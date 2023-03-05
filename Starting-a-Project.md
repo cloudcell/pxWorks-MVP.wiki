@@ -30,9 +30,10 @@ Each socket name must start with a new line. So a typical input socket will have
 [], where the part within the square brackets ("[]") is optional.
 3. "run.meta" -- a text file whose first line states the name of the executable and second line -- the name of the script that the executable must run. For example a block running code in R will have the following two lines:
 
-`Rscript`
+<pre>Rscript
+block.MULTIPLY.R
+</pre>
 
-`block.MULTIPLY.R`
 
 After you have created the block, it becomes available in the library. Any folder that resides in the library folder (you can set it via "Settings"("Gear") menu) and has the file "run.meta" is treated as a block.
 
