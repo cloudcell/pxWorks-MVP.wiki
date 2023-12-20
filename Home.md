@@ -17,7 +17,7 @@ SOURCE CODE
 EXAMPLES
 * [Design pattern “Heartbeat”](https://usercontent.irccloud-cdn.com/file/lg7hdIdA/DesignPatternHeartbeat_v3.zip)
 * [“Parallel Processing Simulation” Demo](https://usercontent.irccloud-cdn.com/file/GyE4SFS3/DesignPatternParallels_v2.zip)
-“Yahoo Finance Data Reader” Demo (R package quantmod is required)
+* [“Yahoo Finance Data Reader” Demo (R package quantmod is required)](https://usercontent.irccloud-cdn.com/file/yL9bZeyb/DesignPatternDataReader_v3.zip)
 
 INSTALLATION AND USAGE INSTRUCTIONS
 1. Install R on your system and make sure it’s in the $PATH (alternatively, you can set search paths for R, Python, etc. executables in “Settings”(“gear”) menu, separating the paths by a semicolon)
